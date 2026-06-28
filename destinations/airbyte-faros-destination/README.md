@@ -13,13 +13,13 @@ Any additional source streams can be handled by providing a JSONata expression f
 ### Run from Airbyte
 
 1. Open Airbyte UI
-2. Go to Settings -> Destinations -> New Connector
+2. Go to Workspace settings -> Sources/Destinations -> New connector -> Add a new Docker connector
 3. Set image - `farosai/airbyte-faros-destination`
 4. Set documentation - `https://github.com/faros-ai/airbyte-connectors`
 5. Set the desired version `x.y.z`, e.g the latest [![](https://img.shields.io/docker/v/farosai/airbyte-faros-destination?color=blue&label=docker)](https://hub.docker.com/r/farosai/airbyte-faros-destination/tags)
 6. Click Add
 
-More details on how to add a custom connector can be found in the [official Airbyte guide](https://docs.airbyte.com/integrations/custom-connectors).
+More details on how to add a custom connector can be found in the [official Airbyte guide](https://docs.airbyte.com/platform/operator-guides/using-custom-connectors).
 
 ### Run from Terminal
 
