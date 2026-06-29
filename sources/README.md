@@ -9,10 +9,10 @@
 ## Helpful Documentation
 
 The [Airbyte Specification
-doc](https://docs.airbyte.com/connector-development/#the-airbyte-specification)
+doc](https://docs.airbyte.com/platform/understanding-airbyte/airbyte-protocol)
 describes each step of an Airbyte Source in detail. Also read [Airbyte's
 development
-guide](https://docs.airbyte.com/connector-development#adding-a-new-connector).
+guide](https://docs.airbyte.com/platform/connector-development/connector-builder-ui/overview).
 This repository will automatically release the sources as Docker images via
 Github Actions.
 
@@ -38,7 +38,7 @@ object in `resources/spec.json`. Update this file with your source's
 configuration parameters, making sure to protect any sensitive parameters by
 setting `"airbyte_secret": true` in their corresponding properties.
 
-See this [guide](https://github.com/airbytehq/airbyte/blob/master/airbyte-webapp/docs/HowTo-ConnectionSpecification.md)
+See this [guide](https://docs.airbyte.com/platform/connector-development/connector-specification-reference)
 on how to preview the Airbyte UI elements generated from the specification.
 
 ### 3: Implement Check command
@@ -91,7 +91,7 @@ outputted and persisted. For example, if the interval is 100, the stream's state
 will be persisted after reading every 100 records. It is undefined by default,
 meaning the state is only persisted after all streams in the source have
 finished reading records. Alternatively, you can implement [Stream
-Slicing](https://docs.airbyte.com/connector-development/cdk-python/stream-slices)
+Slicing](https://docs.airbyte.com/platform/connector-development/cdk-python/stream-slices)
 by overriding the `streamSlices()` method, but for most cases, setting a
 checkpoint interval should be sufficient.
 
